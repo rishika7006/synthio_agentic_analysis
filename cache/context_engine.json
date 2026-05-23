@@ -1,0 +1,37 @@
+{
+  "_note": "Cached LLM output replayed when no API key is set. Regenerated live when ANTHROPIC_API_KEY or OPENAI_API_KEY is present.",
+  "records": [
+    {
+      "hcp": "Dr Jamie Davis",
+      "specialty": "Nephrology",
+      "account": "Pacific Hospital",
+      "read": "AT RISK",
+      "reveal": "Infusion centre at capacity, nursing unsure on the protocol, a prior-auth denied on appeal, and payer mix leaves co-pay short; weighing a switch.",
+      "action": "Operational rescue: infusion re-training and a capacity plan, prior-auth appeal support, and affordability beyond the co-pay card."
+    },
+    {
+      "hcp": "Dr Jamie Lee",
+      "specialty": "Nephrology",
+      "account": "Bay Hospital",
+      "read": "SLIPPING",
+      "reveal": "Cites a meta-analysis that the benefit is overstated, and a competitor's data made GAZYVA the no-longer-obvious choice.",
+      "action": "Medical-affairs response with an evidence rebuttal and comparative data. A medical save, not a sales call."
+    },
+    {
+      "hcp": "Dr Casey Miller",
+      "specialty": "Nephrology",
+      "account": "Bay Medical Center",
+      "read": "CHAMPION",
+      "reveal": "Recommends GAZYVA to colleagues and shares reprints unprompted.",
+      "action": "Activate as a peer influencer: a speaker slot and peer-to-peer outreach to the wavering physicians nearby."
+    },
+    {
+      "hcp": "Dr Blake Johnson",
+      "specialty": "Nephrology",
+      "account": "Pacific Clinic",
+      "read": "GROW",
+      "reveal": "High LN potential but low share, blocked by cost (patients cannot afford it) and sees the label update as immaterial.",
+      "action": "Lead with affordability and health economics plus co-pay enrolment, and bring local outcomes to earn the first new starts."
+    }
+  ]
+}

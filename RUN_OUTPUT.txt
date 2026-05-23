@@ -1,0 +1,40 @@
+[llm] REPLAY mode -> no API key, using cached model outputs in cache/
+========================================================================
+GAZYVA agentic analysis pipeline
+========================================================================
+
+[orchestrator] task 1/5  ->  DataProfilerAgent: load the star schema and profile its scope
+     [DataProfilerAgent] loaded 9 tables from data
+     [DataProfilerAgent] scope: 90 HCPs, 9 reps, 24 accounts, 3278 rep notes
+[orchestrator] DataProfilerAgent finished in 0.02s
+
+[orchestrator] task 2/5  ->  QuantAnalystAgent: compute commercial metrics and theme volumes
+     [QuantAnalystAgent] TRx=30,821, NBRx=9,983, net/mo=2.0
+     [QuantAnalystAgent] tiers (A/B/C)=[343, 342, 343] CV=0.09, corr(activity,TRx)=-0.11
+[orchestrator] QuantAnalystAgent finished in 0.20s
+
+[orchestrator] task 3/5  ->  SignalExtractionAgent: LLM: extract a per-physician next-best-action from the notes
+     [SignalExtractionAgent] gathered 40 notes for Dr Jamie Davis (Nephrology, Pacific Hospital)
+     [SignalExtractionAgent] gathered 13 notes for Dr Jamie Lee (Nephrology, Bay Hospital)
+     [SignalExtractionAgent] gathered 9 notes for Dr Casey Miller (Nephrology, Bay Medical Center)
+     [SignalExtractionAgent] gathered 40 notes for Dr Blake Johnson (Nephrology, Pacific Clinic)
+     [SignalExtractionAgent] replay: loaded 4 cached LLM records from cache/context_engine.json
+     [SignalExtractionAgent] wrote 4 physician records -> outputs/context_engine.json
+[orchestrator] SignalExtractionAgent finished in 0.01s
+
+[orchestrator] task 4/5  ->  InsightSynthesisAgent: LLM: synthesize cross-cutting insights
+     [InsightSynthesisAgent] replay: loaded 4 cached insights from cache/ai_insights.json
+     [InsightSynthesisAgent] wrote 4 insights -> outputs/ai_insights.json
+     [InsightSynthesisAgent]   - Competitor wins on convenience, not efficacy
+     [InsightSynthesisAgent]   - At risk means different things
+     [InsightSynthesisAgent]   - Cost has two faces
+     [InsightSynthesisAgent]   - Advocacy has an expiry date
+[orchestrator] InsightSynthesisAgent finished in 0.00s
+
+[orchestrator] task 5/5  ->  ReportComposerAgent: assemble the final analysis report
+     [ReportComposerAgent] composed analysis_report.json: 4 physician records, 4 insights
+[orchestrator] ReportComposerAgent finished in 0.00s
+
+========================================================================
+pipeline complete -> see outputs/analysis_report.json
+========================================================================
