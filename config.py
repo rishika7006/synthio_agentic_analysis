@@ -25,7 +25,7 @@ CACHE_DIR = HERE / "cache"
 OUT_DIR.mkdir(exist_ok=True)
 
 # Model selection (overridable via environment variables)
-ANTHROPIC_MODEL = os.getenv("ANTHROPIC_MODEL", "claude-3-5-sonnet-latest")
+ANTHROPIC_MODEL = os.getenv("ANTHROPIC_MODEL", "claude-sonnet-4-5")
 OPENAI_MODEL = os.getenv("OPENAI_MODEL", "gpt-4o")
 
 # Physicians to deep-extract with the LLM, each tied to the account where their
